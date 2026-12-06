@@ -1,0 +1,56 @@
+[
+  {
+    "grade": "السادس الابتدائي",
+    "type": "وزاري فقط",
+    "source": "طلاب العراق",
+    "url": "https://qus.haltaelam.com/ministerial/primary/",
+    "reported_groups": 69,
+    "years": "2021–2026",
+    "notes": "صفحة فهرس صور؛ افتح المجموعة لتحميل الصورة الأصلية من الموقع."
+  },
+  {
+    "grade": "الثالث المتوسط",
+    "type": "وزاري فقط",
+    "source": "طلاب العراق",
+    "url": "https://qus.haltaelam.com/ministerial/middle-3/",
+    "reported_groups": null,
+    "years": "حسب المواد والسنوات المتاحة",
+    "notes": "الفهرس العام يعرض 114 مجموعة للثالث المتوسط لأنواع مختلفة؛ يجب اختيار الوزاري فقط."
+  },
+  {
+    "grade": "السادس الإعدادي العلمي",
+    "type": "وزاري فقط",
+    "source": "طلاب العراق",
+    "url": "https://qus.haltaelam.com/ministerial/prep/",
+    "reported_groups": 189,
+    "years": "2020–2026",
+    "notes": "ضمن صفحة الإعدادية؛ اختر السادس العلمي والمادة والسنة والدور."
+  },
+  {
+    "grade": "السادس الإعدادي الأدبي",
+    "type": "وزاري فقط",
+    "source": "طلاب العراق",
+    "url": "https://qus.haltaelam.com/ministerial/prep/",
+    "reported_groups": 112,
+    "years": "2020–2026",
+    "notes": "ضمن صفحة الإعدادية؛ اختر السادس الأدبي والمادة والسنة والدور."
+  },
+  {
+    "grade": "السادس الابتدائي والثالث المتوسط والسادس الإعدادي",
+    "type": "وزاري وتمهيدي - تحقق من التصنيف",
+    "source": "أسئلتنا",
+    "url": "https://www.aselatna.com/",
+    "reported_groups": null,
+    "years": "2017–2026 حسب التصنيفات الظاهرة",
+    "notes": "مصدر إضافي يعرض أسئلة وأجوبة؛ راجع كل منشور وتحقق من كونه وزارياً."
+  },
+  {
+    "grade": "الثالث المتوسط والسادس الإعدادي",
+    "type": "روابط تجميعية",
+    "source": "IraqEduExams Telegram",
+    "url": "https://t.me/s/IraqEduExams?before=1825",
+    "reported_groups": null,
+    "years": "توجد منشورات لسنوات متعددة",
+    "notes": "قناة تجميعية؛ تحقق من كل رابط وحقوق استخدام الملفات."
+  }
+]
